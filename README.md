@@ -15,7 +15,7 @@ Our team is developing a prototype that helps education advisors organize studen
 | Subject | Focus |
 | --- | --- |
 | Corporate Strategy · adidas | Assessed customer value and core capabilities for a team strategy presentation. |
-| BMW | University project in progress. |
+| Corporate Strategy · BMW | Ongoing corporate strategy analysis. |
 | Business Model Development | Contributed to market sizing for a campus learning hub concept. |
 | Data Management & Analytics | Translated business goals into analysis questions and worked with data quality and Tableau. |
 
