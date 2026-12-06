@@ -4,6 +4,8 @@
 
 I’m pursuing junior PMO and digital project coordination roles in Germany. I bring 5+ years of data analytics experience in FinTech, HealthTech, and consulting, with a focus on KPI reporting, dashboards, and communicating results to stakeholders.
 
+**Chatdok Health** · Part-time volunteer work in data analytics and dashboard reporting.
+
 ## Agile project work
 
 **CampusKompass · Hochschule Hof**
